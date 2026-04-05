@@ -1,0 +1,51 @@
+#main_worker {
+    height: 1fr;
+    padding: 0 1;
+}
+
+.section_title {
+    text-style: bold;
+    margin-top: 1;
+    color: $accent;
+}
+
+.hint {
+    color: $text-muted;
+    margin-bottom: 1;
+}
+
+#row_lb_worker {
+    height: auto;
+    margin-bottom: 1;
+}
+
+#row_lb_worker Input {
+    width: 1fr;
+    margin-right: 1;
+}
+
+#input_worker_text {
+    margin-bottom: 1;
+}
+
+#toolbar_worker {
+    height: auto;
+    margin-top: 1;
+    margin-bottom: 1;
+}
+
+#toolbar_worker Button {
+    margin-right: 1;
+}
+
+#lbl_log_worker {
+    text-style: bold;
+    margin-top: 1;
+}
+
+#event_log_worker {
+    height: 14;
+    border: tall $primary;
+    background: $surface;
+    margin-bottom: 1;
+}

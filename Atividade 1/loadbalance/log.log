@@ -1,0 +1,3 @@
+2026-04-05 18:11:19 [LB] Escutando 0.0.0.0:5000 (stale=10.0s, cleanup 2.0s)
+2026-04-05 18:11:19 [LB] MASTER registado -> 127.0.0.1:5001
+2026-04-05 18:12:01 [LB] Master 127.0.0.1:5001 removido por timeout (sem heartbeat)
